@@ -1,3 +1,4 @@
-Meu parceri
+Meu parcero
+
 
 Socorro
